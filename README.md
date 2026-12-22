@@ -43,7 +43,3 @@ Construindo produtos de seguros e ferramentas internas de IA pra times de engenh
 [LinkedIn](https://linkedin.com/in/luizotaviocariocafilho) · [Email](mailto:luizotaviocariocafilho@gmail.com)
 
 ---
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=luiz123o&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=transparent" height="160" />
-</p>
